@@ -1,1 +1,0 @@
-public class scratch3 { public static void main(String[] args) throws Exception { Class<?> clazz = Class.forName("com.hrms.db.repositories.Expense_Management.ExpenseClaimRepositoryImpl"); for(Class<?> i : clazz.getInterfaces()){ System.out.println(i.getName()); } } }
